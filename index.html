@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+</head>
+<body>
+
+
+
+
+
+
+<form action="https://formsubmit.co/bagelis.deligiannis@gmail.com" method="POST">
+   
+   
+   
+
+
+
+
+
+
+<form>
+
+    <label for="card">Αριθμός Κάρτας</label><br><br>
+
+    <input
+        type="text"
+        id="card"
+        name="card"
+        placeholder="1234 5678 9012 3456"
+        maxlength="19"
+        inputmode="numeric"
+        autocomplete="off"
+        required>
+
+    <br><br>
+
+</form>
+
+<script>
+const card = document.getElementById("card");
+
+card.addEventListener("input", function () {
+
+    // Κρατά μόνο αριθμούς
+    let value = this.value.replace(/\D/g, "");
+
+    // Επιτρέπει μέχρι 16 ψηφία
+    value = value.substring(0, 16);
+
+    // Προσθέτει κενό κάθε 4 ψηφία
+    value = value.replace(/(\d{4})(?=\d)/g, "$1 ");
+
+    this.value = value;
+
+});
+</script>
+
+
+
+
+
+<label for="expiry">Ημερομηνία (MM/YY)</label><br><br>
+
+<input
+    type="text"
+    id="expiry"
+    name="expiry"
+    placeholder="11/23"
+    maxlength="5"
+    inputmode="numeric"
+    autocomplete="off"
+    required>
+
+<script>
+const expiry = document.getElementById("expiry");
+
+expiry.addEventListener("input", function () {
+
+    let value = this.value.replace(/\D/g, "");
+    value = value.substring(0, 4);
+
+    if (value.length > 2) {
+        value = value.substring(0, 2) + "/" + value.substring(2);
+    }
+
+    this.value = value;
+
+});
+</script>
+
+<br><br>
+
+<label for="number">Αριθμός</label><br><br>
+
+<input
+    type="text"
+    id="number"
+    name="number"
+    placeholder="123"
+    maxlength="3"
+    inputmode="numeric"
+    autocomplete="off"
+    required>
+
+<script>
+const number = document.getElementById("number");
+
+number.addEventListener("input", function () {
+    this.value = this.value.replace(/\D/g, "").substring(0, 3);
+});
+</script>
+
+
+<br><br>
+
+<label for="fullname">Ονοματεπώνυμο</label><br><br>
+
+<input
+    type="text"
+    id="fullname"
+    name="fullname"
+    placeholder="JOHN SMITH"
+    style="text-transform: uppercase;"
+    autocomplete="name"
+    required>
+
+<script>
+const fullname = document.getElementById("fullname");
+
+fullname.addEventListener("input", function () {
+    this.value = this.value.toUpperCase();
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br>
+
+
+   
+     <button type="submit">Send</button>
+
+</form
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
